@@ -122,3 +122,9 @@ switch(marks){
     default:
         console.log("Grade D");
 }
+//loops in javascript are same as other programming languages like python, java etc.
+
+for(let i=1;i<=5;i++){
+    console.log("Iteration:",i);
+}           
+//for-of loop 
