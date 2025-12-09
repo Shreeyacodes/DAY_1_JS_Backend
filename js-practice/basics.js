@@ -128,3 +128,38 @@ for(let i=1;i<=5;i++){
     console.log("Iteration:",i);
 }           
 //for-of loop 
+let languages=["JavaScript", "Python", "Java", "C++"];
+let count=0;
+for(let lang of languages)
+    {
+    console.log("Language", ++count, ":", lang);
+    count++;
+    }
+//for-of is used to iterate over iterable objects like arrays, strings, maps, sets etc.
+
+//for-in loop is used to iterate over the properties of an object.
+let car={make:"Toyota", model:"Camry", year:2020};
+
+for(let key in car){
+    console.log(key + ":", car[key]);
+}   
+
+//string methods in javascript
+let message="        Hello, welcome to JavaScript programming!      ";
+
+console.log("Message length:", message.length);
+console.log("Uppercase message:", message.toUpperCase());
+console.log("Lowercase message:", message.toLowerCase());
+console.log("Index of 'JavaScript':", message.indexOf("JavaScript"));
+console.log("Substring (7, 14):", message.substring(7, 14));
+console.log("Replace 'JavaScript' with 'JS':", message.replace("JavaScript", "JS"));    
+console.log("Original message remains unchanged:", message.trim());
+//slice,concat,split,replace,charAt etc are some other string methods in javascript.
+console.log("Trimmed message:", message.trim());    
+console.log("Slice (7, 18):", message.slice(7, 18));
+console.log("Concatenate with ' Enjoy coding!':", message.trim().concat(" Enjoy coding!"));
+console.log("Split by space:", message.trim().split(" "));      
+console.log("Character at index 5:", message.charAt(5));
+console.log("Ends with 'programming!':", message.trim().endsWith("programming!"));
+console.log("Starts with 'Hello':", message.trim().startsWith("Hello"));        
+//array methods in javascript
